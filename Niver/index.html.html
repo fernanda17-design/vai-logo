@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário Júlia! ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul-mar: #1a5276;
+            --azul-claro: #ebf5fb;
+            --dourado: #d4af37;
+            --branco: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--azul-claro), var(--branco));
+            color: var(--azul-mar);
+            overflow-x: hidden;
+        }
+
+        /* Animação de Brilhos */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Cabeçalho */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+            border-bottom: 5px solid var(--dourado);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: var(--azul-mar);
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .sub-title {
+            font-size: 1.5rem;
+            color: var(--dourado);
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        /* Seção de Fotos */
+        .gallery {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .photo-card {
+            background: var(--branco);
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 2px solid var(--dourado);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Mensagem */
+        .message-box {
+            background: var(--azul-mar);
+            color: var(--branco);
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 50px 50px 0 0;
+            margin-top: 50px;
+        }
+
+        .message-box p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+        }
+
+        /* Decorações Marítimas/Flores */
+        .decoration {
+            font-size: 2rem;
+            margin: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: var(--dourado);
+        }
+
+        /* Estrela/Brilho flutuante */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .floating-element {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="stars" id="sparkles"></div>
+
+    <header>
+        <div class="floating-element">
+            <span style="font-size: 50px;">🌸</span>
+            <span style="font-size: 40px;">🐚</span>
+            <span style="font-size: 50px;">✨</span>
+        </div>
+        <h1>Feliz Aniversário Júlia!</h1>
+        <div class="sub-title">MUITAS FELICIDADES E QUE TUDO DE BOM ACONTEÇA PRA VOCÊ!</div>
+    </header>
+
+    <section class="gallery">
+        <h2 style="font-family: 'Dancing Script'; font-size: 3rem; color: var(--dourado);">Alguns Momentos</h2>
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img src="d88f90b3-ff75-46ea-8433-56654a45aaef.jfif" alt="Foto 1">
+                <p>Risonha 💙</p>
+            </div>
+            <div class="photo-card">
+                <img src="c47dde1f-e689-4877-a91e-b637770fc561.jfif" alt="Foto 2">
+                <p>✨21/01✨</p>
+            </div>
+            <div class="photo-card">
+                <img src="0b010906-4a7f-4ac2-8245-f8f2eed05c74.jfif" alt="Foto 3">
+                <p>Piticas 💙</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="message-box">
+        <div class="decoration">🐚 🌸 ✨ 🐚</div>
+        <h2>Uma mensagem simples...</h2>
+        <p>
+            "Parabéns Juliana, desejo tudo de bom pra você, que esse ano tenha ainda mais conquistas e alegrias na sua vida. Continue sendo essa garota gentil e risonha que você é."
+        </p>
+        <div class="decoration">✨✨✨</div>
+    </div>
+
+    <footer>
+        Aproveite seu dia!
+    </footer>
+
+    <script>
+        // Adiciona pequenos brilhos aleatórios no fundo
+        const sparklesContainer = document.getElementById('sparkles');
+        for (let i = 0; i < 50; i++) {
+            const sparkle = document.createElement('div');
+            sparkle.innerHTML = '✨';
+            sparkle.style.position = 'absolute';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.fontSize = (Math.random() * 15 + 10) + 'px';
+            sparkle.style.opacity = Math.random();
+            sparkle.style.color = '#d4af37';
+            sparklesContainer.appendChild(sparkle);
+        }
+    </script>
+
+    <div id="music-container" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+    <button id="music-btn" onclick="toggleMusic()" style="
+        background-color: var(--azul-mar);
+        color: var(--dourado);
+        border: 2px solid var(--dourado);
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        font-size: 24px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;">
+        🎵
+    </button>
+    
+    <audio id="meuAudio" loop>
+        <source src="c:\Users\Fernanda\Downloads\G-Eazy ft. Christoph Andersson - Tumblr Girls [edit audio].mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+</div>
+
+<script>
+    var audio = document.getElementById("meuAudio");
+    var btn = document.getElementById("music-btn");
+
+    function toggleMusic() {
+        if (audio.paused) {
+            audio.play();
+            btn.innerHTML = "⏸️";
+            btn.style.transform = "scale(1.1)";
+        } else {
+            audio.pause();
+            btn.innerHTML = "🎵";
+            btn.style.transform = "scale(1.0)";
+        }
+    }
+</script>
+
+</body>
+</html>
